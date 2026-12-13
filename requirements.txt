@@ -1,0 +1,6 @@
+streamlit
+joblib
+pandas
+google-genai
+pyPDF2
+scikit-learn
